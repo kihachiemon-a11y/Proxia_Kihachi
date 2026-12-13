@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Serif+JP:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-px-ink bg-white antialiased;
+    font-feature-settings: "palt" 1;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .dark body {
+    @apply bg-dark-bg text-dark-text;
+  }
+
+  ::selection {
+    @apply bg-px-brand-wash text-px-brand-ink;
+  }
+}
+
+@layer components {
+  /* ---- Ishare Buttons ---- */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-ishare-teal text-white text-sm font-medium rounded-btn hover:bg-ishare-teal-dark transition-colors duration-150 leading-none;
+  }
+
+  .btn-primary-lg {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-ishare-teal text-white text-base font-semibold rounded-btn hover:bg-ishare-teal-dark transition-colors duration-150;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 border border-ishare-border bg-white text-ishare-text text-sm font-medium rounded-btn hover:border-ishare-teal hover:text-ishare-teal transition-colors duration-150 leading-none;
+  }
+
+  .btn-outline-teal {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 border border-ishare-teal text-ishare-teal text-sm font-medium rounded-btn hover:bg-ishare-teal hover:text-white transition-colors duration-150;
+  }
+
+  /* ---- Ishare Cards ---- */
+  .ishare-card {
+    @apply bg-white rounded-card shadow-card hover:shadow-card-hover hover:-translate-y-0.5 transition-all duration-200 overflow-hidden;
+  }
+
+  .ishare-card-flat {
+    @apply bg-white rounded-card border border-ishare-border hover:border-ishare-teal transition-all duration-200 overflow-hidden;
+  }
+
+  /* ---- Ishare Tags / Pills ---- */
+  .ishare-tag {
+    @apply inline-flex items-center px-3 py-1 text-xs font-medium rounded-full bg-ishare-bg text-ishare-text-mid border border-ishare-border;
+  }
+
+  .ishare-tag-teal {
+    @apply inline-flex items-center px-3 py-1 text-xs font-medium rounded-full bg-ishare-teal-light text-ishare-teal;
+  }
+
+  .ishare-tag-orange {
+    @apply inline-flex items-center px-3 py-1 text-xs font-medium rounded-full bg-ishare-orange-light text-ishare-orange;
+  }
+
+  /* ---- Ishare Nav ---- */
+  .ishare-nav-link {
+    @apply text-sm text-ishare-text-mid hover:text-ishare-teal transition-colors duration-150 font-medium;
+  }
+
+  .ishare-nav-link.active {
+    @apply text-ishare-teal;
+  }
+
+  /* ---- Ishare Section Labels ---- */
+  .section-label {
+    @apply text-xs font-medium tracking-widest uppercase text-ishare-muted;
+  }
+
+  /* ---- Ishare Divider ---- */
+  .divider {
+    @apply border-t border-ishare-border;
+  }
+
+  /* ---- Ishare Tab ---- */
+  .ishare-tab {
+    @apply px-4 py-3 text-sm font-medium text-ishare-muted border-b-2 border-transparent hover:text-ishare-text transition-colors duration-150 cursor-pointer;
+  }
+
+  .ishare-tab.active {
+    @apply text-ishare-teal border-ishare-teal;
+  }
+
+  /* ---- Prose ---- */
+  .prose-decode {
+    @apply max-w-content mx-auto;
+  }
+
+  .prose-decode h2 {
+    @apply font-sans text-h2 font-bold text-ishare-text mt-10 mb-4;
+  }
+
+  .prose-decode h3 {
+    @apply font-sans text-h3 font-semibold text-ishare-text mt-8 mb-3;
+  }
+
+  .prose-decode p {
+    @apply text-body text-ishare-text-mid mb-5 leading-relaxed;
+  }
+
+  .prose-decode blockquote {
+    @apply border-l-4 border-ishare-teal bg-ishare-teal-light px-5 py-3 my-6 text-ishare-text-mid;
+  }
+
+  .prose-decode ul {
+    @apply list-disc list-inside mb-5 text-ishare-text-mid space-y-1;
+  }
+
+  /* ---- Category accent strip on cards ---- */
+  .category-strip {
+    @apply absolute top-0 left-0 right-0 h-1 bg-ishare-teal;
+  }
+
+  /* ---- Dark mode overrides ---- */
+  .dark .ishare-card {
+    @apply bg-dark-card shadow-none border border-dark-border;
+  }
+
+  .dark .ishare-card-flat {
+    @apply bg-dark-card border-dark-border;
+  }
+
+  .dark .ishare-tag {
+    @apply bg-dark-bg text-dark-muted border-dark-border;
+  }
+
+  .dark .ishare-tag-teal {
+    @apply bg-ishare-teal/20 text-ishare-teal-mid;
+  }
+}
+
+
+/* ---------------------------------------------------------------------------
+ * Proxia v2 primitives
+ * ------------------------------------------------------------------------- */
+@layer components {
+  .px-shell { @apply max-w-shell mx-auto px-4 sm:px-6 lg:px-8; }
+  .px-num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1, "palt" 0; }
+  .px-h1 { @apply font-display font-bold text-[1.75rem] sm:text-[2.125rem] leading-[1.25] tracking-[-0.01em] text-px-ink; }
+  .px-h2 { @apply font-display font-bold text-[1.25rem] leading-[1.35] text-px-ink; }
+  .px-h3 { @apply font-display font-bold text-[1rem] leading-[1.4] text-px-ink; }
+  .px-lede { @apply text-[0.9375rem] leading-[1.8] text-px-ink2; }
+  .px-meta { @apply text-xs text-px-ink3; }
+  .px-link { @apply text-px-brand hover:text-px-brand-ink underline-offset-2 hover:underline; }
+  .px-panel { @apply bg-px-fill rounded-lg; }
+  .px-input { @apply h-9 w-full rounded-md bg-px-fill px-3 text-sm text-px-ink placeholder:text-px-ink3 focus:outline-none focus:ring-2 focus:ring-px-brand/30 focus:border-px-brand; }
+  .px-select { @apply h-9 rounded-md bg-px-fill pl-2.5 pr-7 text-sm text-px-ink focus:outline-none focus:ring-2 focus:ring-px-brand/30 focus:border-px-brand; }
+  .px-btn { @apply inline-flex items-center justify-center gap-1.5 h-9 px-3.5 rounded-md text-sm font-medium border border-px-line bg-white text-px-ink hover:border-px-ink3 transition-colors; }
+  .px-btn-primary { @apply inline-flex items-center justify-center gap-1.5 h-9 px-4 rounded-md text-sm font-medium bg-px-brand text-white hover:bg-px-brand-ink transition-colors; }
+  .px-th { @apply text-left text-xs font-normal text-px-ink3 px-3 py-2 bg-px-fill border-b border-px-line2 whitespace-nowrap; }
+  .px-td { @apply px-3 py-3.5 border-b border-px-line2 align-top text-sm; }
+}
+
+:focus-visible { outline: 2px solid #003B54; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

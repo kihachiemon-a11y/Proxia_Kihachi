@@ -1,0 +1,26 @@
+{
+ "version": "v3.3",
+ "generatedAt": "2026-11-23",
+ "source": "ADB_Integrated.xlsx + decks_data_v3.json + Proxia_DB設計・データ（更新版）.xlsx",
+ "files": {
+  "activists.json": "47 母体運用会社マスター（A001〜A047）",
+  "vehicles.json": "96 vehicle/SPC/個人名義マスター",
+  "campaigns.json": "171 キャンペーン集約（campaign_id単位、デックURL含む）",
+  "events.json": "259 個別イベント（5%報告/書簡/総会/TOB等）",
+  "decks.json": "63 デック/書簡/サイトURL（日英併記、URL検証済）",
+  "tags.json": "タグ体系（提案類型/イベント類型/結末/メディアタグ）",
+  "sources.json": "56 出典URL一覧",
+  "kpi_pivot.json": "クロス集計（年×母体／結末分布／タグ分布／成功度）",
+  "murakami.json": "旧村上系深堀シート",
+  "frameworks.json": "10の問い + 案件類型マトリクス",
+  "companies_linkages.json": "136 企業×活動家×キャンペーンの連携ビュー"
+ },
+ "totalRows": {
+  "activists": 47,
+  "vehicles": 96,
+  "campaigns": 171,
+  "events": 259,
+  "decks": 63,
+  "companies_in_data": 136
+ }
+}

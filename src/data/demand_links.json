@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "note": "要求（親イベント×要求タグ）と、対応・結果イベントのひも付け。assessment は編集判断"
+  },
+  "links": [
+    {
+      "campaignId": "3d_sapporo_001",
+      "demandEventId": "E0123",
+      "tagCode": "SPINOFF",
+      "responseEventIds": ["E0126"],
+      "resultEventIds": [],
+      "assessment": "不明",
+      "note": "不動産分離・スピンオフ提案（E0123）の後、2025年12月に不動産売却（E0126）。要求の受入かどうかは原資料で未確認",
+      "source": ""
+    }
+  ]
+}

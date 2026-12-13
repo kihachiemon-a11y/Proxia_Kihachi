@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "source": "Proxia_DB（プロキシー助言会社）.xlsx"
+ },
+ "advisors": [
+  {
+   "id": "iss",
+   "shortName": "ISS",
+   "name": "Institutional Shareholder Services",
+   "hq": "Rockville, MD",
+   "founded": "1985年",
+   "traits": [
+    "世界最大級のプロキシー助言会社",
+    "定量基準・ガバナンス基準に基づく判断が強め",
+    "機関投資家への影響力が特に大きい",
+    "会社側の資本効率・取締役会責任を厳しく見る"
+   ]
+  },
+  {
+   "id": "glass-lewis",
+   "shortName": "Glass Lewis",
+   "name": "Glass, Lewis & Co.",
+   "hq": "San Francisco, CA",
+   "founded": "2003年",
+   "traits": [
+    "ISSと並ぶ主要プロキシー助言会社",
+    "取締役会の実効性や個別事情を重視する傾向",
+    "ISSに次ぐ影響力を持つ有力助言会社",
+    "候補者の経験・独立性・追加価値を重視して判断"
+   ]
+  }
+ ]
+}

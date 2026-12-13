@@ -1,0 +1,2685 @@
+[
+  {
+    "ticker": "6502",
+    "nameJp": "東芝",
+    "marketSegment": "東証一部→上場廃止2023",
+    "activists": [
+      "A001",
+      "A004",
+      "A013",
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_toshiba_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "TOB成立",
+        "latestDate": "2023-09-22"
+      },
+      {
+        "campaignId": "3d_toshiba_001",
+        "manager": "3D Investment Partners",
+        "outcome": "否決",
+        "latestDate": "2022-03-24"
+      },
+      {
+        "campaignId": "farallon_toshiba_001",
+        "manager": "Farallon Capital Management",
+        "outcome": "一部可決",
+        "latestDate": "2021-03-14"
+      },
+      {
+        "campaignId": "oasis_toshiba_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2021-04"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3382",
+    "nameJp": "セブン&アイ・ホールディングス",
+    "marketSegment": "プライム",
+    "activists": [
+      "A011",
+      "A026",
+      "A035",
+      "A042"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "valueact_7i_001",
+        "manager": "ValueAct Capital",
+        "outcome": "否決",
+        "latestDate": "2023-05-25"
+      },
+      {
+        "campaignId": "artisan_7i_001",
+        "manager": "Artisan Partners",
+        "outcome": "継続中",
+        "latestDate": "2024-08"
+      },
+      {
+        "campaignId": "couchetard_7i_001",
+        "manager": "Alimentation Couche-Tard",
+        "outcome": "撤退",
+        "latestDate": "2025-07-17"
+      },
+      {
+        "campaignId": "ito_family_7i_001",
+        "manager": "伊藤家",
+        "outcome": "TOB不成立",
+        "latestDate": "2024-11"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9749",
+    "nameJp": "富士ソフト",
+    "marketSegment": "プライム→上場廃止2025",
+    "activists": [
+      "A004",
+      "A036",
+      "A037"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "3d_fujisoft_001",
+        "manager": "3D Investment Partners",
+        "outcome": "TOB成立",
+        "latestDate": "2025-02-20"
+      },
+      {
+        "campaignId": "kkr_fujisoft_001",
+        "manager": "Kohlberg Kravis Roberts",
+        "outcome": "TOB成立",
+        "latestDate": "2025-02-20"
+      },
+      {
+        "campaignId": "bain_fujisoft_001",
+        "manager": "Bain Capital",
+        "outcome": "撤退",
+        "latestDate": "2025-02"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6406",
+    "nameJp": "フジテック",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005",
+      "A043"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_fujitec_001",
+        "manager": "Oasis Management",
+        "outcome": "可決",
+        "latestDate": "2023-03"
+      },
+      {
+        "campaignId": "uchiyama_fujitec_001",
+        "manager": "個人",
+        "outcome": "否決",
+        "latestDate": "2023-06-21"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9681",
+    "nameJp": "東京ドーム",
+    "marketSegment": "東証一部→上場廃止2021",
+    "activists": [
+      "A005",
+      "A039"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_tokyodome_001",
+        "manager": "Oasis Management",
+        "outcome": "達成",
+        "latestDate": "2021-01-19"
+      },
+      {
+        "campaignId": "mitsui_tokyodome_001",
+        "manager": "三井不動産",
+        "outcome": "TOB成立",
+        "latestDate": "2020-11-27"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6758",
+    "nameJp": "ソニーグループ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A012"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "thirdpoint_sony_001",
+        "manager": "Third Point LLC",
+        "outcome": "撤退",
+        "latestDate": "2020-08-19"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7912",
+    "nameJp": "大日本印刷",
+    "marketSegment": "プライム",
+    "activists": [
+      "A010"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "elliott_dnp_001",
+        "manager": "Elliott Management",
+        "outcome": "撤退",
+        "latestDate": "2024-09"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "1890",
+    "nameJp": "東洋建設",
+    "marketSegment": "プライム",
+    "activists": [
+      "A016"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "yfo_toyo_001",
+        "manager": "Yamauchi Family Office",
+        "outcome": "TOB成立",
+        "latestDate": "2025-08"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5021",
+    "nameJp": "コスモエネルギーHD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008",
+      "A040"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "city_index_cosmo_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "撤退",
+        "latestDate": "2023-12"
+      },
+      {
+        "campaignId": "iwatani_cosmo_001",
+        "manager": "岩谷産業",
+        "outcome": "達成",
+        "latestDate": "2023-12"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9531",
+    "nameJp": "東京ガス",
+    "marketSegment": "プライム",
+    "activists": [
+      "A010"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "elliott_tokyogas_001",
+        "manager": "Elliott Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8801",
+    "nameJp": "三井不動産",
+    "marketSegment": "プライム",
+    "activists": [
+      "A010"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "elliott_mitsui_001",
+        "manager": "Elliott Management",
+        "outcome": "部分達成",
+        "latestDate": "2024-04"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9984",
+    "nameJp": "SoftBank Group",
+    "marketSegment": "プライム",
+    "activists": [
+      "A010"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "elliott_softbank_001",
+        "manager": "Elliott Management",
+        "outcome": "継続中",
+        "latestDate": "2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8053",
+    "nameJp": "住友商事",
+    "marketSegment": "",
+    "activists": [
+      "A010"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "elliott_sumitomo_001",
+        "manager": "Elliott Management",
+        "outcome": "継続中",
+        "latestDate": "2024-04-29"
+      },
+      {
+        "campaignId": "elliott_sumitomo_corp_001",
+        "manager": "Elliott Management",
+        "outcome": "継続中",
+        "latestDate": "2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4676",
+    "nameJp": "フジ・メディア・HD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A006",
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "dalton_fmh_001",
+        "manager": "Dalton Investments / Rising Sun Management",
+        "outcome": "継続中",
+        "latestDate": "2025-07-10"
+      },
+      {
+        "campaignId": "city_index_fmh_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-04-03"
+      },
+      {
+        "campaignId": "murakami_fujihd_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-12"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8304",
+    "nameJp": "あおぞら銀行",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "city_index_aozora_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "撤退",
+        "latestDate": "2024-06-11"
+      },
+      {
+        "campaignId": "murakami_aozora_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "撤退",
+        "latestDate": "2024-06"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3751",
+    "nameJp": "日本アジアグループ",
+    "marketSegment": "上場廃止2021",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "city_index_jag_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "TOB成立",
+        "latestDate": "2021-07"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6104",
+    "nameJp": "東芝機械(現芝浦機械)",
+    "marketSegment": "",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "city_index_toshiba_machine_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "TOB不成立",
+        "latestDate": "2020-01-21"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8303",
+    "nameJp": "新生銀行(現SBI新生銀行)",
+    "marketSegment": "",
+    "activists": [
+      "A008",
+      "A044"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "city_index_shinsei_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "TOB成立",
+        "latestDate": "2023"
+      },
+      {
+        "campaignId": "sbi_shinsei_001",
+        "manager": "SBIホールディングス",
+        "outcome": "TOB成立",
+        "latestDate": "2023"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9107",
+    "nameJp": "川崎汽船",
+    "marketSegment": "プライム",
+    "activists": [
+      "A001"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_kline_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7222",
+    "nameJp": "日産車体",
+    "marketSegment": "",
+    "activists": [
+      "A001",
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_nissan_shatai_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2023-06"
+      },
+      {
+        "campaignId": "effissimo_nissanshatai_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2026"
+      },
+      {
+        "campaignId": "strategic_nissanshatai_001",
+        "manager": "Strategic Capital",
+        "outcome": "一部可決",
+        "latestDate": "2024-06"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7201",
+    "nameJp": "日産自動車",
+    "marketSegment": "プライム",
+    "activists": [
+      "A001",
+      "A008",
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_nissan_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2024-09"
+      },
+      {
+        "campaignId": "city_index_nissan_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2024-11"
+      },
+      {
+        "campaignId": "strategic_nissan_motor_2026",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "2026"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5741",
+    "nameJp": "UACJ",
+    "marketSegment": "",
+    "activists": [
+      "A001"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_uacj_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2024-08"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6707",
+    "nameJp": "Sanken Electric",
+    "marketSegment": "",
+    "activists": [
+      "A001"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_sanken_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2026"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2168",
+    "nameJp": "パソナグループ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_pasona_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-07-29"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4581",
+    "nameJp": "大正製薬HD",
+    "marketSegment": "旧プライム→上場廃止2024",
+    "activists": [
+      "A005",
+      "A024"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_taisho_001",
+        "manager": "Oasis Management",
+        "outcome": "係争中",
+        "latestDate": "2024-01-16"
+      },
+      {
+        "campaignId": "rmb_taisho_001",
+        "manager": "RMB Capital",
+        "outcome": "係争中",
+        "latestDate": "2024-07"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4452",
+    "nameJp": "花王",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_kao_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4967",
+    "nameJp": "小林製薬",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_kobayashi_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3865",
+    "nameJp": "北越コーポレーション",
+    "marketSegment": "",
+    "activists": [
+      "A005",
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_hokuetsu_001",
+        "manager": "Oasis Management",
+        "outcome": "否決",
+        "latestDate": "2024-06"
+      },
+      {
+        "campaignId": "avi_hokuetsu_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9627",
+    "nameJp": "アインHD",
+    "marketSegment": "",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_ain_001",
+        "manager": "Oasis Management",
+        "outcome": "否決",
+        "latestDate": "2024-08"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7984",
+    "nameJp": "コクヨ",
+    "marketSegment": "",
+    "activists": [
+      "A005",
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_kokuyo_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      },
+      {
+        "campaignId": "avi_kokuyo_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9009",
+    "nameJp": "京成電鉄",
+    "marketSegment": "プライム",
+    "activists": [
+      "A014",
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "palliser_keisei_001",
+        "manager": "Palliser Capital",
+        "outcome": "継続中",
+        "latestDate": "2023-10-17"
+      },
+      {
+        "campaignId": "murakami_keisei_2024",
+        "manager": "旧村上ファンド系",
+        "outcome": "プレスのみ",
+        "latestDate": "2024-11"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6178",
+    "nameJp": "Japan Post Holdings",
+    "marketSegment": "",
+    "activists": [
+      "A014"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "palliser_japanpost_001",
+        "manager": "Palliser Capital",
+        "outcome": "継続中",
+        "latestDate": "2025-11-19"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5233",
+    "nameJp": "太平洋セメント",
+    "marketSegment": "",
+    "activists": [
+      "A014"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "palliser_taiheiyo_001",
+        "manager": "Palliser Capital",
+        "outcome": "継続中",
+        "latestDate": "2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5332",
+    "nameJp": "TOTO",
+    "marketSegment": "",
+    "activists": [
+      "A014"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "palliser_toto_001",
+        "manager": "Palliser Capital",
+        "outcome": "継続中",
+        "latestDate": "2026-02"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2802",
+    "nameJp": "味の素",
+    "marketSegment": "",
+    "activists": [
+      "A014"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "palliser_ajinomoto_001",
+        "manager": "Palliser Capital",
+        "outcome": "継続中",
+        "latestDate": "2026-03-31"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8818",
+    "nameJp": "京阪神ビルディング",
+    "marketSegment": "プライム",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_keihanshin_001",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5930",
+    "nameJp": "文化シヤッター",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_bunka_001",
+        "manager": "Strategic Capital",
+        "outcome": "否決",
+        "latestDate": "2024-04-16"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3205",
+    "nameJp": "ダイドーリミテッド",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_daidoh_001",
+        "manager": "Strategic Capital",
+        "outcome": "撤退",
+        "latestDate": "2024-07"
+      },
+      {
+        "campaignId": "strategic_dydo_001",
+        "manager": "Strategic Capital",
+        "outcome": "撤退",
+        "latestDate": "2024-下期"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8014 / 3402",
+    "nameJp": "蝶理 / 東レ",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_chori_toray_001",
+        "manager": "Strategic Capital",
+        "outcome": "否決",
+        "latestDate": "2023-2024"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5334",
+    "nameJp": "日本特殊陶業 / Niterra",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_ngk_001",
+        "manager": "Strategic Capital",
+        "outcome": "部分達成",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9024",
+    "nameJp": "西武HD",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_seibu_001",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2021-2023"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6516",
+    "nameJp": "山洋電気",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_sanyo_2026",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2026-04"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9882",
+    "nameJp": "イエローハット",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_yellowhat_2026",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2026-04"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5331",
+    "nameJp": "ノリタケ",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_noritake_2026",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2026-04"
+      },
+      {
+        "campaignId": "strategic_noritake_001",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5401/5449",
+    "nameJp": "日本製鉄/大阪製鉄",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_nipponsteel_2026",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2026-04"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2501",
+    "nameJp": "サッポロHD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A004"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "3d_sapporo_001",
+        "manager": "3D Investment Partners",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8129",
+    "nameJp": "東邦ホールディングス",
+    "marketSegment": "プライム",
+    "activists": [
+      "A004",
+      "A003"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "3d_toho_001",
+        "manager": "3D Investment Partners",
+        "outcome": "係争中",
+        "latestDate": "2025-12"
+      },
+      {
+        "campaignId": "ichigo_toho_001",
+        "manager": "Ichigo Asset Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9302",
+    "nameJp": "三井倉庫HD",
+    "marketSegment": "",
+    "activists": [
+      "A004"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "3d_mitsui_warehouse_001",
+        "manager": "3D Investment Partners",
+        "outcome": "継続中",
+        "latestDate": "2025-05-19"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4185",
+    "nameJp": "JSR",
+    "marketSegment": "上場廃止2024",
+    "activists": [
+      "A011",
+      "A038",
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "valueact_jsr_001",
+        "manager": "ValueAct Capital",
+        "outcome": "撤退",
+        "latestDate": "2024-04-16"
+      },
+      {
+        "campaignId": "jic_jsr_001",
+        "manager": "JIC",
+        "outcome": "TOB成立",
+        "latestDate": "2023-06-26"
+      },
+      {
+        "campaignId": "murakami_jsr_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "TOB成立",
+        "latestDate": "2024-04"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7733",
+    "nameJp": "オリンパス",
+    "marketSegment": "",
+    "activists": [
+      "A011"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "valueact_olympus_001",
+        "manager": "ValueAct Capital",
+        "outcome": "部分達成",
+        "latestDate": "2020-2021"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6098",
+    "nameJp": "リクルートHD",
+    "marketSegment": "",
+    "activists": [
+      "A011"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "valueact_recruit_001",
+        "manager": "ValueAct Capital",
+        "outcome": "継続中",
+        "latestDate": "2023-11"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6920",
+    "nameJp": "レーザーテック",
+    "marketSegment": "プライム",
+    "activists": [
+      "A028"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "scorpion_lasertec_001",
+        "manager": "Scorpion Capital",
+        "outcome": "継続中",
+        "latestDate": "2024-06-05"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4973",
+    "nameJp": "日本Pure Chemical",
+    "marketSegment": "",
+    "activists": [
+      "A023"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "hibiki_jpc_001",
+        "manager": "Hibiki Path Advisors",
+        "outcome": "継続中",
+        "latestDate": "2025-05-26"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9401",
+    "nameJp": "TBS Holdings",
+    "marketSegment": "",
+    "activists": [
+      "A023"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "hibiki_tbs_001",
+        "manager": "Hibiki Path Advisors",
+        "outcome": "否決",
+        "latestDate": "2024-05-14"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3230",
+    "nameJp": "Star Mica HD",
+    "marketSegment": "",
+    "activists": [
+      "A023"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "hibiki_starmica_001",
+        "manager": "Hibiki Path Advisors",
+        "outcome": "継続中",
+        "latestDate": "2022-11"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8345/8366/8369/8382",
+    "nameJp": "岩手銀行/滋賀銀行/京都銀行/中国銀行",
+    "marketSegment": "",
+    "activists": [
+      "A002"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "silchester_chigin_001",
+        "manager": "Silchester International",
+        "outcome": "否決",
+        "latestDate": "2022"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6201",
+    "nameJp": "豊田自動織機",
+    "marketSegment": "",
+    "activists": [
+      "A029",
+      "A015",
+      "A041",
+      "A010"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "longchamp_toyota_loom_001",
+        "manager": "Longchamp",
+        "outcome": "継続中",
+        "latestDate": "2025-06"
+      },
+      {
+        "campaignId": "avi_toyota_loom_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2015-継続"
+      },
+      {
+        "campaignId": "toyoda_loom_mbo_001",
+        "manager": "トヨタG",
+        "outcome": "継続中",
+        "latestDate": "2025-04-25"
+      },
+      {
+        "campaignId": "elliott_toyota_industries_001",
+        "manager": "Elliott Management",
+        "outcome": "継続中",
+        "latestDate": "2026-02"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8227",
+    "nameJp": "しまむら",
+    "marketSegment": "",
+    "activists": [
+      "A045"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "maf_shimamura_001",
+        "manager": "マネックスG",
+        "outcome": "継続中",
+        "latestDate": "2025-05-15"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6923",
+    "nameJp": "スタンレー電気",
+    "marketSegment": "",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "city_index_stanley_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-03-19"
+      },
+      {
+        "campaignId": "murakami_stanley_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-03-25"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2432",
+    "nameJp": "DeNA",
+    "marketSegment": "",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "nomura_dena_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-10"
+      },
+      {
+        "campaignId": "murakami_dena_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-12"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3106",
+    "nameJp": "倉敷紡績(クラボウ)",
+    "marketSegment": "",
+    "activists": [
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_kurabo_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9301",
+    "nameJp": "三菱倉庫",
+    "marketSegment": "",
+    "activists": [
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_mlogi_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4628",
+    "nameJp": "SK化研",
+    "marketSegment": "",
+    "activists": [
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_skk_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2018-継続"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7752",
+    "nameJp": "リコー",
+    "marketSegment": "プライム",
+    "activists": [
+      "A001"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_ricoh_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2026"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4769",
+    "nameJp": "Soft99コーポレーション",
+    "marketSegment": "スタンダード",
+    "activists": [
+      "A001"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "effissimo_soft99_001",
+        "manager": "Effissimo Capital Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2026"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "1719",
+    "nameJp": "安藤ハザマ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_andohazama_001",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3549",
+    "nameJp": "クスリのアオキHD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_kusurinoaoki_001",
+        "manager": "Oasis Management",
+        "outcome": "係争中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "1861",
+    "nameJp": "熊谷組",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_kumagai_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7157",
+    "nameJp": "ライフネット生命",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_lifenet_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6594",
+    "nameJp": "ニデック",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_nidec_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9468",
+    "nameJp": "KADOKAWA",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_kadokawa_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8136",
+    "nameJp": "サンリオ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_sanrio_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3569",
+    "nameJp": "セーレン",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_seiren_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9684",
+    "nameJp": "スクウェア・エニックスHD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A004"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "3d_squareenix_001",
+        "manager": "3D Investment Partners",
+        "outcome": "継続中",
+        "latestDate": "2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2327",
+    "nameJp": "NSソリューションズ (NSSOL)",
+    "marketSegment": "プライム",
+    "activists": [
+      "A004"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "3d_nssol_001",
+        "manager": "3D Investment Partners",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5901",
+    "nameJp": "東洋製罐グループHD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A004"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "3d_toyoseikan_001",
+        "manager": "3D Investment Partners",
+        "outcome": "継続中",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7278",
+    "nameJp": "エクセディ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_excedy_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2024-10"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "1518",
+    "nameJp": "三井松島HD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_mitsui_matsushima_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-01"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6145",
+    "nameJp": "NITTOKU",
+    "marketSegment": "スタンダード",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_nittoku_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2024-09"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8803",
+    "nameJp": "平和不動産",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_heiwafudosan_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2024-11"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9006",
+    "nameJp": "京浜急行電鉄",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_keikyu_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2025-02"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2540",
+    "nameJp": "養命酒製造",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_yomeishu_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2026-02"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2972",
+    "nameJp": "サンケイリアルエステート投資法人",
+    "marketSegment": "REIT",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_sankeire_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2026-01-28"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7940",
+    "nameJp": "ウェーブロックホールディングス",
+    "marketSegment": "スタンダード",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_waveloc_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "継続中",
+        "latestDate": "2026-11-12(?)"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8595",
+    "nameJp": "ジャフコ・グループ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_jafco_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "部分達成",
+        "latestDate": "2022"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "1822",
+    "nameJp": "大豊建設",
+    "marketSegment": "プライム",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_otoyo_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "撤退",
+        "latestDate": "2022"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3751(旧)",
+    "nameJp": "日本アジアグループ",
+    "marketSegment": "プライム→上場廃止",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_japanasia_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "TOB成立",
+        "latestDate": "2021-08-01"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8303(旧)",
+    "nameJp": "新生銀行",
+    "marketSegment": "プライム→上場廃止",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_shinsei_001",
+        "manager": "旧村上ファンド系",
+        "outcome": "撤退",
+        "latestDate": "2024-12"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8804",
+    "nameJp": "東京建物",
+    "marketSegment": "プライム",
+    "activists": [
+      "A014"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "palliser_tokyotatemono_001",
+        "manager": "Palliser Capital",
+        "outcome": "継続中",
+        "latestDate": "2024-10"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9682",
+    "nameJp": "DTSコーポレーション",
+    "marketSegment": "プライム",
+    "activists": [
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_dts_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4956",
+    "nameJp": "コニシ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A015",
+      "A003"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_konishi_001",
+        "manager": "Asset Value Investors",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      },
+      {
+        "campaignId": "ichigo_konishi_001",
+        "manager": "Ichigo Asset Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4272",
+    "nameJp": "日本化薬",
+    "marketSegment": "プライム",
+    "activists": [
+      "A002"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "silchester_nipponkayaku_001",
+        "manager": "Silchester International",
+        "outcome": "継続中",
+        "latestDate": "2020-2026"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4202",
+    "nameJp": "ダイセル",
+    "marketSegment": "プライム",
+    "activists": [
+      "A002"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "silchester_daicel_001",
+        "manager": "Silchester International",
+        "outcome": "継続中",
+        "latestDate": "2020-2026"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8382",
+    "nameJp": "中国銀行",
+    "marketSegment": "プライム",
+    "activists": [
+      "A002"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "silchester_chugoku_bank_001",
+        "manager": "Silchester International",
+        "outcome": "継続中",
+        "latestDate": "2020-"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8366",
+    "nameJp": "滋賀銀行",
+    "marketSegment": "プライム",
+    "activists": [
+      "A002"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "silchester_shiga_bank_001",
+        "manager": "Silchester International",
+        "outcome": "継続中",
+        "latestDate": "2020-"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8359",
+    "nameJp": "八十二銀行",
+    "marketSegment": "プライム",
+    "activists": [
+      "A002"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "silchester_82bank_001",
+        "manager": "Silchester International",
+        "outcome": "継続中",
+        "latestDate": "2020-"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4613",
+    "nameJp": "関西ペイント",
+    "marketSegment": "プライム",
+    "activists": [
+      "A002"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "silchester_kansaipaint_001",
+        "manager": "Silchester International",
+        "outcome": "継続中",
+        "latestDate": "2026-04"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8358",
+    "nameJp": "スルガ銀行",
+    "marketSegment": "プライム",
+    "activists": [
+      "A022"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "indus_suruga_001",
+        "manager": "Indus Capital",
+        "outcome": "継続中",
+        "latestDate": "2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3963",
+    "nameJp": "シンクロ・フード",
+    "marketSegment": "プライム",
+    "activists": [
+      "A021"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "lim_synchronicity_001",
+        "manager": "LIM Advisors",
+        "outcome": "継続中",
+        "latestDate": "2025-02"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4912",
+    "nameJp": "ライオン",
+    "marketSegment": "プライム",
+    "activists": [
+      "A025"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "jac_lion_001",
+        "manager": "Japan Activation Capital",
+        "outcome": "継続中",
+        "latestDate": "2024-10"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6772",
+    "nameJp": "東京コスモス電機",
+    "marketSegment": "スタンダード",
+    "activists": [
+      "A030"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "axiom_tokyocosmos_001",
+        "manager": "Swiss-Asia / Axiom",
+        "outcome": "可決",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3031",
+    "nameJp": "ラクーンHD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A017"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "taiyo_raccoon_001",
+        "manager": "Taiyo Pacific Partners",
+        "outcome": "継続中",
+        "latestDate": "2020-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2790",
+    "nameJp": "ナフコ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A020"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "symphony_nafco_001",
+        "manager": "Symphony Financial Partners",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "5011",
+    "nameJp": "ニチレキ",
+    "marketSegment": "プライム",
+    "activists": [
+      "A020"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "symphony_nichireki_001",
+        "manager": "Symphony Financial Partners",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9699",
+    "nameJp": "ニシオHD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A020"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "symphony_nishio_001",
+        "manager": "Symphony Financial Partners",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7212",
+    "nameJp": "かなでHD（旧 さがみHD）",
+    "marketSegment": "スタンダード",
+    "activists": [
+      "A020"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "symphony_kanade_001",
+        "manager": "Symphony Financial Partners",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7956",
+    "nameJp": "ピジョン",
+    "marketSegment": "プライム",
+    "activists": [
+      "A018"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "misaki_pigeon_001",
+        "manager": "Misaki Capital",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7537",
+    "nameJp": "丸文",
+    "marketSegment": "プライム",
+    "activists": [
+      "A018"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "misaki_marubun_001",
+        "manager": "Misaki Capital",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "9876",
+    "nameJp": "コックス",
+    "marketSegment": "スタンダード",
+    "activists": [
+      "A018"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "misaki_cox_001",
+        "manager": "Misaki Capital",
+        "outcome": "TOB成立",
+        "latestDate": "2024"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6740",
+    "nameJp": "ジャパンディスプレイ (JDI)",
+    "marketSegment": "スタンダード",
+    "activists": [
+      "A003"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "ichigo_jdi_001",
+        "manager": "Ichigo Asset Management",
+        "outcome": "経営陣応諾",
+        "latestDate": "2020-2025"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "2433",
+    "nameJp": "博報堂DY HD",
+    "marketSegment": "プライム",
+    "activists": [
+      "A003"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "ichigo_hakuhodo_001",
+        "manager": "Ichigo Asset Management",
+        "outcome": "継続中",
+        "latestDate": "2020-2025"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "3302",
+    "nameJp": "帝国繊維",
+    "marketSegment": "プライム",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_teikokuseni_001",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "1898",
+    "nameJp": "世紀東急工業",
+    "marketSegment": "プライム",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_seikitokyu_001",
+        "manager": "Strategic Capital",
+        "outcome": "継続中",
+        "latestDate": "2020-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8410",
+    "nameJp": "セブン銀行",
+    "marketSegment": "プライム",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_sevenbank_001",
+        "manager": "Oasis Management",
+        "outcome": "継続中",
+        "latestDate": "2023-2024"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7011",
+    "nameJp": "三菱重工業（参考）",
+    "marketSegment": "プライム",
+    "activists": [],
+    "campaigns": [
+      {
+        "campaignId": "cevian_mhi_001",
+        "manager": "Cevian Capital (参考)",
+        "outcome": "継続中",
+        "latestDate": "2020-2022"
+      }
+    ],
+    "isCurrentTarget": true,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6971",
+    "nameJp": "京セラ",
+    "marketSegment": "",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_kyocera_001",
+        "manager": "Oasis Management",
+        "outcome": "生きている",
+        "latestDate": "2025-06-11"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4631",
+    "nameJp": "DIC",
+    "marketSegment": "",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_dic_001",
+        "manager": "Oasis Management",
+        "outcome": "生きている",
+        "latestDate": "2025-03"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4626",
+    "nameJp": "Taiyo Holdings(太陽HD)",
+    "marketSegment": "",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_taiyo_001",
+        "manager": "Oasis Management",
+        "outcome": "生きている",
+        "latestDate": "2025-06-23"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4849",
+    "nameJp": "エン・ジャパン",
+    "marketSegment": "",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_enjapan_001",
+        "manager": "Oasis Management",
+        "outcome": "保有のみ",
+        "latestDate": "2025-04"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7974",
+    "nameJp": "任天堂(過去)",
+    "marketSegment": "",
+    "activists": [
+      "A005"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "oasis_nintendo_2013",
+        "manager": "Oasis Management",
+        "outcome": "archive.orgでのみ",
+        "latestDate": "2013"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6367",
+    "nameJp": "ダイキン工業",
+    "marketSegment": "",
+    "activists": [
+      "A010"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "elliott_daikin_2026",
+        "manager": "Elliott Management",
+        "outcome": "生きている",
+        "latestDate": "2026-04-27"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8125",
+    "nameJp": "ワキタ",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_wakita_2025",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "2025-05-22"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8057",
+    "nameJp": "内田洋行",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_uchida_yoko_001",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "2017-継続"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8871",
+    "nameJp": "ゴールドクレスト",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_goldcrest_001",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "7226",
+    "nameJp": "極東開発工業",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_kyokuto_kaihatsu_001",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "8093",
+    "nameJp": "極東貿易",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_kyokuto_boueki_001",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "2022-2024"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6619",
+    "nameJp": "ダブル・スコープ",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_double_scope_001",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "直近"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6335",
+    "nameJp": "東京機械製作所",
+    "marketSegment": "",
+    "activists": [
+      "A009"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "strategic_tokyo_machine_2026",
+        "manager": "Strategic Capital",
+        "outcome": "生きている",
+        "latestDate": "2026-04"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6345",
+    "nameJp": "アイチコーポレーション",
+    "marketSegment": "",
+    "activists": [
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_aichi_001",
+        "manager": "Asset Value Investors",
+        "outcome": "生きている",
+        "latestDate": "2024-2025"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6727",
+    "nameJp": "ワコム",
+    "marketSegment": "",
+    "activists": [
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_wacom_001",
+        "manager": "Asset Value Investors",
+        "outcome": "生きている",
+        "latestDate": "2025-05-07"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4527",
+    "nameJp": "ロート製薬",
+    "marketSegment": "",
+    "activists": [
+      "A015"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "avi_rohto_001",
+        "manager": "Asset Value Investors",
+        "outcome": "生きている",
+        "latestDate": "2025-04-08"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4886",
+    "nameJp": "アスカ製薬HD",
+    "marketSegment": "",
+    "activists": [
+      "A006"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "navf_aska_001",
+        "manager": "Dalton Investments / Rising Sun Management",
+        "outcome": "生きている",
+        "latestDate": "2025-07-07"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "4326",
+    "nameJp": "インテージHD",
+    "marketSegment": "",
+    "activists": [
+      "A006"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "navf_intage_001",
+        "manager": "Dalton Investments / Rising Sun Management",
+        "outcome": "生きている",
+        "latestDate": "2025"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "1821",
+    "nameJp": "三井住友建設",
+    "marketSegment": "",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_smc_2025",
+        "manager": "旧村上ファンド系",
+        "outcome": "プレスのみ",
+        "latestDate": "2025-03"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "6770",
+    "nameJp": "アルプスアルパイン",
+    "marketSegment": "",
+    "activists": [
+      "A008"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "murakami_alps_alpine_2025",
+        "manager": "旧村上ファンド系",
+        "outcome": "プレスのみ",
+        "latestDate": "2025-03"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  },
+  {
+    "ticker": "-",
+    "nameJp": "(運営体制変更：3D Investment統合)",
+    "marketSegment": "",
+    "activists": [
+      "A023"
+    ],
+    "campaigns": [
+      {
+        "campaignId": "hibiki_3di_merger_2025",
+        "manager": "Hibiki Path Advisors",
+        "outcome": "生きている",
+        "latestDate": "2025-11-28"
+      }
+    ],
+    "isCurrentTarget": false,
+    "outcomeHistory": []
+  }
+]

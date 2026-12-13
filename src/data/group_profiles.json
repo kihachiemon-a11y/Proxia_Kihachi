@@ -1,0 +1,274 @@
+{
+ "_meta": {
+  "source": "Proxia_DB（アクティビスト）.xlsx",
+  "note": "推定AUMは算出方法未確定（要件定義書8章No.3）。表示時は必ず推計と明示。",
+  "asOf": "2026-11",
+  "note2": "2026-11-23：プロフィールを公開情報で作成（冒頭に【アクティビスト型】【エンゲージメント型】）。対象外の主体を削除"
+ },
+ "profiles": [
+  {
+   "groupId": "A001",
+   "shortName": "エフィッシモ・キャピタル",
+   "legalName": "Effissimo Capital Management Pte. Ltd.",
+   "aumEstimate": "¥1000B",
+   "hq": "Singapore（260 Orchard Road, The Heeren）",
+   "founded": "2006年",
+   "representative": "高坂卓志・今井陽一郎・佐藤久彰（共同創業者・取締役）",
+   "profile": "【アクティビスト型】旧村上ファンド（MACアセットマネジメント）出身の高坂卓志・今井陽一郎ら3名が2006年6月にシンガポールで設立。\nシンガポール金融管理局（MAS）の資本市場サービス免許（ファンド運用業）を持つ。\n日本株の運用額は1兆円超と報じられる国内最大級のアクティビスト。\n対象企業の株式を10〜40%近くまで買い進めて長期保有し（クリーピング・テイクオーバー）、取締役派遣・株主提案・臨時株主総会の招集請求で経営に関与する。\n主な事例：学研HD（2008年に社長解任の株主提案）、川崎汽船（約4割を保有し2019年に社外取締役を派遣）、東芝（2021年3月の臨時株主総会で株主提案が可決）、リコー、日産車体など。\n公式サイト（effissimo.com）は閲覧時に認証画面が出るため内容は未確認。",
+   "website": "https://www.effissimo.com/"
+  },
+  {
+   "groupId": "A002",
+   "shortName": "シルチェスター・インターナショナル",
+   "legalName": "Silchester International Investors LLP",
+   "aumEstimate": "",
+   "hq": "London, UK",
+   "founded": "1994年",
+   "representative": "",
+   "profile": "【エンゲージメント型】1994年設立のロンドンの運用会社（創業者Stephen Butt）。\n割安な日本株を長期保有するバリュー投資家で、地方銀行などに増配を求める株主提案を行うことがあるが、対立的な公開キャンペーンは少ない。",
+   "website": "https://www.silchester.com/"
+  },
+  {
+   "groupId": "A003",
+   "shortName": "いちごアセットマネジメント",
+   "legalName": "Ichigo Asset Management International, Pte. Ltd.（いちごアセットマネジメント）",
+   "aumEstimate": "",
+   "hq": "Singapore/東京, Singapore/Japan",
+   "founded": "2005年",
+   "representative": "スコット・キャロン（いちごアセットマネジメント代表取締役社長）",
+   "profile": "【エンゲージメント型】スコット・キャロンが2006年に設立した運用会社。\n米欧の財団・大学基金の資金で日本株に長期投資し、経営陣との対話で企業価値向上を支援する。\n投資先の取締役に就く例もある（東京機械製作所等）。",
+   "website": "https://www.ichigoasset.com/"
+  },
+  {
+   "groupId": "A004",
+   "shortName": "3Dインベストメント・パートナーズ",
+   "legalName": "3D Investment Partners Pte. Ltd.",
+   "aumEstimate": "¥500B",
+   "hq": "Singapore",
+   "founded": "2015年",
+   "representative": "長谷川寛（Kanya Hasegawa、創業者・CEO/CIO）",
+   "profile": "【アクティビスト型】2015年にシンガポールで設立。\n株主提案・取締役候補の推薦・キャンペーンサイトでの公開提言を多用する（富士ソフト・東宝・サッポロHD等）。\n【関連】2026年1月、ひびき・パース・アドバイザーズ（A023）の事業が3Dに統合された（ひびき公式サイトで公表）。\nひびきの過去の活動は A023 として別に管理しているので、両方を合わせて見ること。",
+   "website": "https://www.3dipartners.com/"
+  },
+  {
+   "groupId": "A005",
+   "shortName": "オアシス・マネジメント",
+   "legalName": "Oasis Management Company Ltd.",
+   "aumEstimate": "¥1350B",
+   "hq": "Hong Kong",
+   "founded": "2002年",
+   "representative": "セス・フィッシャー（創業者・CIO）",
+   "profile": "【アクティビスト型】Highbridge出身のセス・フィッシャーが2002年に設立、香港本拠。\n銘柄ごとのキャンペーンサイト（「A Better 〇〇」等）、株主提案、臨時株主総会の招集で経営陣の交代を求める対立型の手法で知られる（花王・フジテック・北越コーポレーション等）。",
+   "website": "https://oasiscm.com/"
+  },
+  {
+   "groupId": "A006",
+   "shortName": "ダルトン・インベストメンツ",
+   "legalName": "Dalton Investments, Inc.（旧 Dalton Investments LLC）",
+   "aumEstimate": "",
+   "hq": "Los Angeles, US",
+   "founded": "1999年",
+   "representative": "ジェームズ・B・ローゼンワルド3世（共同創業者・CIO）",
+   "profile": "【アクティビスト型】1999年にローゼンワルドとスティーブ・パースキーが設立、米ロサンゼルス本拠。\nNAVF（ニッポン・アクティブ・バリュー・ファンド）と連携し、中小型株を中心に株主提案や取締役選任の提案を行う（フジ・メディアHDでは取締役の入れ替えを提案）。",
+   "website": "https://www.daltoninvestments.com/"
+  },
+  {
+   "groupId": "A007",
+   "shortName": "ニッポン・アクティブ・バリュー・ファンド",
+   "legalName": "Nippon Active Value Fund plc（投資助言：Rising Sun Management Ltd.）",
+   "aumEstimate": "",
+   "hq": "London, UK",
+   "founded": "2020年",
+   "representative": "ポール・フォークス・デイビス（Rising Sun Management 会長）",
+   "profile": "【アクティビスト型】2020年2月にロンドン証券取引所に上場した日本中小型株の投資信託。\n投資助言会社Rising Sun Managementが運用し、ダルトンの日本チームが調査を担う。\n株主提案のほか、TOB提案（インテージHD等）も行う。",
+   "website": "https://www.nipponactivevaluefund.com/"
+  },
+  {
+   "groupId": "A008",
+   "shortName": "旧村上ファンド系（シティインデックスイレブンス等）",
+   "legalName": "株式会社シティインデックスイレブンス・株式会社レノ・株式会社南青山不動産・株式会社エスグラントコーポレーション・株式会社ATRA ほか（村上世彰氏の関係会社）",
+   "aumEstimate": "¥500B",
+   "hq": "東京/Singapore, Japan/Singapore",
+   "founded": "2006年",
+   "representative": "村上世彰（実質的な主宰者）",
+   "profile": "【アクティビスト型】1999年に設立された旧村上ファンド（M&Aコンサルティング、のちMACアセットマネジメント。\n2006年に解散）を率いた村上世彰氏と、その関係会社・親族による投資グループ。\n現在はシティインデックスイレブンス（EDINET E35393）を中核に、レノ・南青山不動産・エスグラントコーポレーション・ATRA等の法人名義で大量保有を行う。\nこのほか、長女の野村絢氏（EDINET E31712）や長男の村上貴輝氏（同 E38513）が個人として大量保有報告書を提出しており、報道でもグループの一員として扱われている（本DBでは公開された報告書・報道の範囲に限って記載）。\n手法は、複数名義での買い集め、自社株買い・増配の要求、他社TOBへの対抗、対象会社の非公開化・資産売却の要求など。\n主な事例：東芝機械（2020年）、日本アジアグループ（2021年）、コスモエネルギーHD（2022〜23年）、エクセディ・三井松島HD（2024年〜）、フジ・メディアHD（2025年）。\nなお、ストラテジックキャピタル（丸木強氏）は旧村上ファンド出身だが独立した別グループとして扱う。",
+   "website": ""
+  },
+  {
+   "groupId": "A009",
+   "shortName": "ストラテジックキャピタル",
+   "legalName": "株式会社ストラテジックキャピタル",
+   "aumEstimate": "¥100B",
+   "hq": "東京, Japan",
+   "founded": "2012年",
+   "representative": "丸木強（代表取締役）",
+   "profile": "【アクティビスト型】旧村上ファンドNo.2の丸木強が2012年9月に設立、東京本拠。\n毎年多数の会社に株主提案を行い、特設サイトで提案理由を公開する。\n京阪神ビルディングへの敵対的TOB（2020年）、日本製鉄への株主提案（2025年）など。",
+   "website": "https://stracap.jp/"
+  },
+  {
+   "groupId": "A010",
+   "shortName": "エリオット・マネジメント",
+   "legalName": "Elliott Investment Management L.P.",
+   "aumEstimate": "¥13000B",
+   "hq": "West Palm Beach, US",
+   "founded": "1977年",
+   "representative": "ポール・シンガー（創業者）",
+   "profile": "【アクティビスト型】1977年にポール・シンガーが設立した米国の大手ヘッジファンド。\n日本では東芝・住友商事・東京ガス・関西電力などに大量保有し、株主還元・資産売却・事業再編を公開書簡で要求する。",
+   "website": "https://www.elliottmgmt.com/"
+  },
+  {
+   "groupId": "A011",
+   "shortName": "バリューアクト・キャピタル",
+   "legalName": "ValueAct Capital Management, L.P.",
+   "aumEstimate": "¥1850B",
+   "hq": "San Francisco, US",
+   "founded": "2000年",
+   "representative": "メイソン・モーフィット（CEO）",
+   "profile": "【アクティビスト型】2000年設立のサンフランシスコの運用会社。\n取締役を送り込む協調型を基本とするが、セブン＆アイHDでは公開書簡と取締役選任議案への反対で対立した。\nオリンパス・JSRなどに投資。",
+   "website": "https://valueact.com/"
+  },
+  {
+   "groupId": "A012",
+   "shortName": "サード・ポイント",
+   "legalName": "Third Point LLC",
+   "aumEstimate": "¥3250B",
+   "hq": "New York, US",
+   "founded": "1995年",
+   "representative": "ダニエル・ローブ（創業者・CEO）",
+   "profile": "【アクティビスト型】1995年にダニエル・ローブが設立したニューヨークのヘッジファンド。\n公開書簡やキャンペーンサイトで事業分離などを要求する（ソニーでは半導体・エンタメ事業の分離を提案）。",
+   "website": "https://www.thirdpoint.com/"
+  },
+  {
+   "groupId": "A013",
+   "shortName": "ファラロン・キャピタル",
+   "legalName": "Farallon Capital Management, L.L.C.",
+   "aumEstimate": "¥7000B",
+   "hq": "San Francisco, US",
+   "founded": "1986年",
+   "representative": "Nicolas Giauque（Managing Partner、2025年〜）",
+   "profile": "【アクティビスト型】1986年設立のサンフランシスコの運用会社。\n再編・TOBなどの局面で大量保有し、東芝の臨時株主総会では株主に議決権行使を呼びかける公開キャンペーンを行った。",
+   "website": "https://www.faralloncapital.co.jp/"
+  },
+  {
+   "groupId": "A014",
+   "shortName": "パリサー・キャピタル",
+   "legalName": "Palliser Capital (UK) Ltd",
+   "aumEstimate": "¥120B",
+   "hq": "London, UK",
+   "founded": "2021年",
+   "representative": "ジェームズ・スミス（創業者・CIO、元エリオット香港責任者）",
+   "profile": "【アクティビスト型】元エリオットのジェームズ・スミスが2021年にロンドンで設立。\n京成電鉄（オリエンタルランド株）・太平洋セメント・TOTOなどで価値向上プランを公表し、株主提案を行う。",
+   "website": "https://www.pallisercap.com/"
+  },
+  {
+   "groupId": "A015",
+   "shortName": "アセット・バリュー・インベスターズ",
+   "legalName": "Asset Value Investors Limited",
+   "aumEstimate": "",
+   "hq": "London, UK",
+   "founded": "1985年",
+   "representative": "ジョー・バウエルンフロイント（CEO・CIO）",
+   "profile": "【アクティビスト型】1985年設立のロンドンの運用会社。\nAVI Japan Opportunity Trust（2018年設定）で現預金や保有資産が厚い日本の小型株に投資し、株主提案・公開書簡で株主還元や資本効率の改善を求める。",
+   "website": "https://www.assetvalueinvestors.com/"
+  },
+  {
+   "groupId": "A016",
+   "shortName": "山内ナンバーテン・ファミリーオフィス",
+   "legalName": "合同会社Yamauchi-No.10 Family Office",
+   "aumEstimate": "",
+   "hq": "京都, Japan",
+   "founded": "2020年",
+   "representative": "山内万丈（代表社員）",
+   "profile": "【アクティビスト型（イベントドリブン）】任天堂創業家（山内家）が2020年に設立したファミリーオフィス。\n東洋建設に対し、他社のTOBに対抗する買収提案と取締役候補の株主提案を行った。\n2021年にタイヨウ・パシフィック・パートナーズの過半を取得。",
+   "website": "https://y-n10.com/"
+  },
+  {
+   "groupId": "A017",
+   "shortName": "タイヨウ・パシフィック・パートナーズ",
+   "legalName": "Taiyo Pacific Partners L.P.",
+   "aumEstimate": "",
+   "hq": "Kirkland (WA), US",
+   "founded": "2001年",
+   "representative": "ブライアン・K・ヘイウッド（CEO）",
+   "profile": "【エンゲージメント型】2003年に米ワシントン州カークランドで設立された、日本株に特化した「友好的アクティビスト」。\n経営陣と協調して企業価値向上を図る。\n2021年12月に山内ナンバーテン・ファミリーオフィス（YFO）の傘下に入った。",
+   "website": "https://www.taiyofunds.com/"
+  },
+  {
+   "groupId": "A018",
+   "shortName": "みさき投資",
+   "legalName": "みさき投資株式会社",
+   "aumEstimate": "",
+   "hq": "東京, Japan",
+   "founded": "2013年",
+   "representative": "中神康議（代表取締役社長）",
+   "profile": "【エンゲージメント型】経営コンサルタント出身の中神康議が2013年に設立。\n「働く株主®」を掲げ、少数の投資先に長期集中投資して経営改善を非公開の対話で支援する。",
+   "website": "https://www.misaki-capital.com/"
+  },
+  {
+   "groupId": "A020",
+   "shortName": "シンフォニー・フィナンシャル・パートナーズ",
+   "legalName": "Symphony Financial Partners (Singapore) Pte. Ltd.",
+   "aumEstimate": "",
+   "hq": "Singapore",
+   "founded": "2000年",
+   "representative": "デービッド・バラン、柴田和彦（共同創業者）",
+   "profile": "【アクティビスト型（イベントドリブン）】デービッド・バランと柴田和彦が設立したシンガポールの日本株特化ファンド。\n株主提案や経営陣へのMBO（非公開化）の働きかけを行う。",
+   "website": "https://symphony-fp.com.sg/"
+  },
+  {
+   "groupId": "A021",
+   "shortName": "リム・アドバイザーズ",
+   "legalName": "LIM Advisors Limited",
+   "aumEstimate": "¥1600B",
+   "hq": "Hong Kong",
+   "founded": "1995年",
+   "representative": "ジョージ・ロング（創業者・会長・CIO）",
+   "profile": "【アクティビスト型】1995年にジョージ・ロングが香港で設立したアジア最古参級のヘッジファンド。\n日本の割安株・再編局面に投資し、主に非公開の対話で働きかける。",
+   "website": "https://www.limadvisors.com/"
+  },
+  {
+   "groupId": "A022",
+   "shortName": "インダス・キャピタル・パートナーズ",
+   "legalName": "Indus Capital Partners, LLC",
+   "aumEstimate": "",
+   "hq": "San Francisco/NY, US",
+   "founded": "2000年",
+   "representative": "",
+   "profile": "【エンゲージメント型】ソロス・ファンド出身のデービッド・コウィッツとシェルダン・カソウィッツが2000年に設立したニューヨークの運用会社。\n日本株のロング・ショート運用が中心で、2025年に東京拠点の責任者を採用して企業への働きかけを強化。",
+   "website": "https://www.induscap.com/"
+  },
+  {
+   "groupId": "A023",
+   "shortName": "ひびき・パース・アドバイザーズ",
+   "legalName": "Hibiki Path Advisors Pte. Ltd.（ひびき・パース・アドバイザーズ）",
+   "aumEstimate": "",
+   "hq": "Singapore",
+   "founded": "2015年",
+   "representative": "清水雄也（創業者・CEO/CIO）",
+   "profile": "【アクティビスト型】ダルトン等を経た清水雄也が2015年にシンガポールで設立。\n日本の中小型株に投資し、株主提案や非公開化の要請を行う（日本高純度化学・巴コーポレーション等）。\n【関連】2026年1月、事業を3Dインベストメント・パートナーズ（A004）に統合（ひびき公式サイトで公表）。\n統合後の活動は3D（A004）側で確認のこと。\n創業者の清水雄也氏は3DのCIOに就任したと報じられている。",
+   "website": "https://www.hibiki-path-advisors.com/"
+  },
+  {
+   "groupId": "A025",
+   "shortName": "ジャパン・アクティベーション・キャピタル",
+   "legalName": "ジャパン・アクティベーション・キャピタル株式会社",
+   "aumEstimate": "",
+   "hq": "東京, Japan",
+   "founded": "2023年",
+   "representative": "大塚博行（代表取締役社長CEO）",
+   "profile": "【エンゲージメント型】カーライル日本法人の副代表だった大塚博行が2023年に設立（旧ニュートン・インベストメント・パートナーズ、2024年7月に社名変更）。\n経営陣と協調し、事業変革まで支援する「アクティベーション」を掲げる（オムロン・ライオン・ピジョン等）。",
+   "website": "https://japanactivationcapital.com/"
+  },
+  {
+   "groupId": "A048",
+   "shortName": "セビアン・キャピタル",
+   "legalName": "Cevian Capital（Cevian Capital AB／AG／LLP）",
+   "aumEstimate": "",
+   "hq": "Stockholm / Zürich / London",
+   "founded": "2002年",
+   "representative": "クリスター・ガーデル、ラーシュ・フォーベリ（共同創業者・マネージングパートナー）",
+   "profile": "【アクティビスト型】2002年にガーデルとフォーベリが設立した欧州最大級のアクティビスト（ストックホルム本拠）。\n大株主として取締役会に関与し、事業再編を求める。\n日本では三菱重工業に投資。",
+   "website": "https://www.ceviancapital.com/"
+  }
+ ]
+}

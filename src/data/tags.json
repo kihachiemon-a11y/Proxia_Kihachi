@@ -1,0 +1,290 @@
+{
+ "proposal": [
+  {
+   "code": "BUYBACK",
+   "label": "増配・自社株買い・大規模還元要求",
+   "note": "株主還元拡大要求"
+  },
+  {
+   "code": "CAPEFF",
+   "label": "資本効率改善（ROE/PBR）",
+   "note": "余剰キャッシュ削減・財務レバレッジ"
+  },
+  {
+   "code": "BOARD",
+   "label": "取締役選任・解任",
+   "note": "プロキシファイト・社外取締役推薦"
+  },
+  {
+   "code": "POISONPILL",
+   "label": "買収防衛策廃止／発動",
+   "note": "ポイズンピル"
+  },
+  {
+   "code": "PRIVATIZE",
+   "label": "MBO・非公開化要求／TOB",
+   "note": "支配権移転・非公開化"
+  },
+  {
+   "code": "DIVEST",
+   "label": "事業売却・分離",
+   "note": "ノンコア事業売却・スピンオフ・親子上場解消"
+  },
+  {
+   "code": "ESG",
+   "label": "ESG関連",
+   "note": "環境・社会・ガバナンス"
+  },
+  {
+   "code": "PARENT_SUB",
+   "label": "親子上場解消",
+   "note": "少数株主保護・親子問題"
+  },
+  {
+   "code": "SPINOFF",
+   "label": "スピンオフ・分社",
+   "note": "事業ポートフォリオ再編"
+  },
+  {
+   "code": "MEDIA",
+   "label": "公開メディアキャンペーン",
+   "note": "「A Better X」型・記者会見"
+  },
+  {
+   "code": "OTHER",
+   "label": "その他",
+   "note": "上記に該当しない要求"
+  },
+  {
+   "code": "COMP",
+   "label": "役員報酬",
+   "note": "報酬水準・株式報酬・業績連動報酬・報酬KPI・報酬制度の見直し"
+  }
+ ],
+ "event": [
+  {
+   "code": "5%報告",
+   "label": "初回大量保有報告書",
+   "note": "EDINET F.Y.提出"
+  },
+  {
+   "code": "変更報告書",
+   "label": "保有割合の変更報告",
+   "note": "±1%以上の変動"
+  },
+  {
+   "code": "株主提案",
+   "label": "定時総会への株主提案",
+   "note": "会社法303条の株主提案権行使"
+  },
+  {
+   "code": "公開書簡",
+   "label": "公開書簡・プレスリリース",
+   "note": "Website / PR"
+  },
+  {
+   "code": "EGM要求",
+   "label": "臨時株主総会招集請求",
+   "note": "会社法297条"
+  },
+  {
+   "code": "EGM(臨時総会)",
+   "label": "臨時株主総会開催・採決",
+   "note": "臨時株主総会開催"
+  },
+  {
+   "code": "株主総会(AGM)",
+   "label": "定時株主総会採決",
+   "note": "定時株主総会"
+  },
+  {
+   "code": "TOB提案",
+   "label": "公開買付提案・実施",
+   "note": "友好的／敵対的"
+  },
+  {
+   "code": "TOB成立",
+   "label": "TOB条件成立",
+   "note": "応募成立"
+  },
+  {
+   "code": "TOB不成立",
+   "label": "TOB条件未達",
+   "note": "応募未達"
+  },
+  {
+   "code": "和解",
+   "label": "会社との和解",
+   "note": "Standstill"
+  },
+  {
+   "code": "撤退/売却",
+   "label": "株式売却・撤退",
+   "note": "Position closed"
+  },
+  {
+   "code": "ショートレポート",
+   "label": "ショートポジションのリサーチ公開",
+   "note": "Activist short"
+  },
+  {
+   "code": "プロキシファイト",
+   "label": "委任状争奪戦",
+   "note": "Proxy contest"
+  },
+  {
+   "code": "経営陣応諾",
+   "label": "経営陣による要求受諾",
+   "note": "受諾型"
+  }
+ ],
+ "outcome": [
+  {
+   "code": "可決",
+   "label": "株主総会で可決",
+   "note": "賛成多数"
+  },
+  {
+   "code": "一部可決",
+   "label": "議案の一部のみ可決",
+   "note": "mixed"
+  },
+  {
+   "code": "否決",
+   "label": "株主総会で否決",
+   "note": "反対多数"
+  },
+  {
+   "code": "撤回",
+   "label": "提案撤回",
+   "note": "活動家／会社いずれかの撤回"
+  },
+  {
+   "code": "TOB成立",
+   "label": "公開買付成立",
+   "note": "応募成立"
+  },
+  {
+   "code": "TOB不成立",
+   "label": "公開買付不成立",
+   "note": "応募未達"
+  },
+  {
+   "code": "和解",
+   "label": "会社との和解",
+   "note": "Standstill"
+  },
+  {
+   "code": "係争中",
+   "label": "訴訟係属中",
+   "note": "Pending litigation"
+  },
+  {
+   "code": "継続中",
+   "label": "活動継続中",
+   "note": "オープン状態"
+  },
+  {
+   "code": "撤退",
+   "label": "ポジション解消",
+   "note": "Exit"
+  },
+  {
+   "code": "経営陣応諾",
+   "label": "経営陣による要求受諾",
+   "note": "Management complied"
+  },
+  {
+   "code": "部分達成",
+   "label": "要求の一部達成",
+   "note": "Partial achievement"
+  },
+  {
+   "code": "達成",
+   "label": "要求が達成された",
+   "note": "Full achievement"
+  }
+ ],
+ "media": [
+  {
+   "code": "継続保有",
+   "label": "長期継続保有",
+   "note": "Long-term holding"
+  },
+  {
+   "code": "史上最大級",
+   "label": "規模・公衆性で史上最大級",
+   "note": "話題性◎"
+  },
+  {
+   "code": "敵対的TOB",
+   "label": "敵対的なTOB／対抗TOB",
+   "note": "紛争性◎"
+  },
+  {
+   "code": "プロキシファイト勝利",
+   "label": "委任状争奪戦で勝利",
+   "note": "希少な勝利事例"
+  },
+  {
+   "code": "経営陣解任",
+   "label": "経営陣・社長解任",
+   "note": "実効性◎"
+  },
+  {
+   "code": "ホワイトナイトEXIT",
+   "label": "ホワイトナイトの介入で売却",
+   "note": "政治的解決"
+  },
+  {
+   "code": "親会社売却",
+   "label": "親会社による株式買取",
+   "note": "解消型"
+  },
+  {
+   "code": "MBO誘発",
+   "label": "MBO・非公開化を誘発",
+   "note": "出口型"
+  },
+  {
+   "code": "地銀ターゲット",
+   "label": "地方銀行への提案",
+   "note": "金融セクター"
+  },
+  {
+   "code": "初の防衛策発動",
+   "label": "史上初の買収防衛策発動",
+   "note": "政策的判断"
+  },
+  {
+   "code": "会計疑義",
+   "label": "会計不正・疑義",
+   "note": "ショートレポート"
+  },
+  {
+   "code": "旧村上家",
+   "label": "旧村上ファンド系",
+   "note": "話題性◎"
+  },
+  {
+   "code": "家族間独立",
+   "label": "家族メンバーの独立路線",
+   "note": "変化"
+  },
+  {
+   "code": "シンガポール拠点",
+   "label": "SG拠点ファンド",
+   "note": "税務的拠点"
+  },
+  {
+   "code": "外資×日本",
+   "label": "外資ファンドが日本企業対象",
+   "note": "Cross-border"
+  },
+  {
+   "code": "国内ファンド",
+   "label": "日本拠点ファンド",
+   "note": "Domestic"
+  }
+ ]
+}
